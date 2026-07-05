@@ -1,0 +1,7 @@
+George Costanza
+Email: george.c@email.com
+Phone: 212-555-0144
+Professional Summary: Frontend Developer with 4 years of experience focusing on Vue.js, TailwindCSS, and JavaScript.
+Technical Skills: JavaScript, Vue, TailwindCSS, HTML5, CSS3, Git
+Experience: Frontend UI Developer | Vandelay Industries | 2022 - Present
+* Designed responsive user interfaces using Vue and Tailwind CSS.

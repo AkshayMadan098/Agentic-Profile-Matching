@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Profile Matching</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-logo">
+                <i class="fa-solid fa-brain-circuit logo-icon"></i>
+                <h1>Agentic Profile Matching <span class="badge-agent">LangGraph Sourcing Agent</span></h1>
+            </div>
+            <div class="header-status">
+                <span class="status-indicator online"></span>
+                <span class="status-text">Stateful Pipeline Active</span>
+            </div>
+        </header>
+
+        <!-- Main Workspace split layout -->
+        <main class="app-workspace">
+            
+            <!-- Left Panel: Job Description Input & Chat -->
+            <section class="workspace-panel left-panel">
+                <!-- Sourcing Input Area -->
+                <div class="card panel-card input-card">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-file-invoice"></i> Sourcing job description</h2>
+                    </div>
+                    <div class="card-body">
+                        <textarea id="jd-textarea" placeholder="Paste Job Description raw text here... (e.g. We need a React Developer with 3+ years experience. Nice to have: Docker.)"></textarea>
+                        <button id="source-btn" class="btn btn-primary">
+                            <span id="btn-text"><i class="fa-solid fa-wand-magic-sparkles"></i> Source & evaluate candidates</span>
+                            <span id="btn-loader" class="loader hidden"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Conversational Refinement Chat -->
+                <div class="card panel-card chat-card">
+                    <div class="card-header">
+                        <h2><i class="fa-solid fa-comments"></i> Sourcing Refinement Assistant</h2>
+                        <button id="reset-session-btn" class="btn-icon" title="Reset Session"><i class="fa-solid fa-arrows-rotate"></i></button>
+                    </div>
+                    <div class="card-body chat-body">
+                        <!-- Chat history window -->
+                        <div id="chat-messages" class="chat-messages">
+                            <div class="message system-message">
+                                <p>Welcome! Drop a job description above to start candidate matching. Once sourced, you can request re-rankings (e.g. <em>"Actually, Node.js is now a Must-Have"</em>) or ask comparison questions (e.g. <em>"Why did Alex score higher than Bob?"</em>) directly in this chat.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Chat input -->
+                        <div class="chat-input-container">
+                            <input type="text" id="chat-input" placeholder="Type refinement feedback or comparison queries..." disabled>
+                            <button id="chat-send-btn" class="btn btn-primary" disabled><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Panel: Sourcing Dashboard -->
+            <section class="workspace-panel right-panel">
+                <!-- Empty State -->
+                <div id="dashboard-empty-state" class="empty-state">
+                    <i class="fa-solid fa-folder-open empty-icon"></i>
+                    <h3>Sourcing Dashboard Empty</h3>
+                    <p>Enter a job description on the left and trigger candidate evaluation to view results.</p>
+                </div>
+
+                <!-- Active Dashboard -->
+                <div id="dashboard-results" class="dashboard-results hidden">
+                    
+                    <!-- Top Section: Extracted Job Requirements -->
+                    <div class="card dashboard-card reqs-card">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-list-check"></i> Extracted Requirements</h3>
+                        </div>
+                        <div class="card-body reqs-body">
+                            <div class="reqs-grid">
+                                <div class="req-group">
+                                    <span class="group-label">Must-Have Skills</span>
+                                    <div id="must-haves-tags" class="tag-container">
+                                        <!-- Dynamic tags -->
+                                    </div>
+                                </div>
+                                <div class="req-group">
+                                    <span class="group-label">Nice-To-Have Skills</span>
+                                    <div id="nice-haves-tags" class="tag-container">
+                                        <!-- Dynamic tags -->
+                                    </div>
+                                </div>
+                                <div class="req-info-badges">
+                                    <div class="info-badge">
+                                        <i class="fa-solid fa-briefcase"></i>
+                                        <span id="req-experience-badge">3+ Years</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Middle Section: Candidates shortlist -->
+                    <div class="shortlist-section-header">
+                        <h3><i class="fa-solid fa-users"></i> Ranked Shortlist ( Funnel Stage 3 )</h3>
+                    </div>
+                    <div id="shortlist-grid" class="shortlist-grid">
+                        <!-- Dynamic Candidate Cards -->
+                    </div>
+
+                    <!-- Bottom Section: Comparison Matrix -->
+                    <div class="card dashboard-card matrix-card">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-table-columns"></i> Sourced Comparison Matrix</h3>
+                        </div>
+                        <div class="card-body" id="comparison-matrix-body">
+                            <!-- Dynamic Markdown Matrix parsed to HTML -->
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Candidate Screening Modal -->
+    <div id="candidate-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-candidate-name">Candidate Screening</h3>
+                <span class="close-modal-btn">&times;</span>
+            </div>
+            <div class="modal-body" id="modal-candidate-body">
+                <!-- Tailored interview questions and gap summaries -->
+            </div>
+        </div>
+    </div>
+    <!-- Custom JS Controller -->
+    <script src="app.js" defer></script>
+</body>
+</html>
+

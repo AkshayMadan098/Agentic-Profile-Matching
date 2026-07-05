@@ -1,0 +1,7 @@
+Diana Prince
+Email: diana.prince@email.com
+Phone: 202-555-0111
+Professional Summary: Junior React Developer with 2 years of experience. Focus on HTML, CSS, JavaScript, and building clean web interfaces.
+Technical Skills: JavaScript, React, HTML5, CSS3, Git
+Experience: Associate Developer | TechStart | 2024 - Present
+* Built React UI widgets and integrated simple REST API endpoints.

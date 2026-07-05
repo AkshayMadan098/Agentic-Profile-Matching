@@ -1,0 +1,7 @@
+Fiona Gallagher
+Email: fiona.g@email.com
+Phone: 312-555-0133
+Professional Summary: DevOps Engineer with 3 years of experience. Specializing in Docker, AWS services, and shell scripting.
+Technical Skills: AWS, Docker, Git, Bash, Python, Linux
+Experience: Systems Engineer | NetDeploy | 2023 - Present
+* Configured automated deployment pipelines and managed cloud resources on AWS.

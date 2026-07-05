@@ -1,0 +1,7 @@
+Hannah Abbott
+Email: hannah.a@email.com
+Phone: 518-555-0155
+Professional Summary: Full Stack Software Engineer with 5 years of experience. Fluent in TypeScript, Node.js, Express, and React.
+Technical Skills: JavaScript, TypeScript, React, Node.js, Express, MongoDB, Git
+Experience: Full Stack Engineer | AppWorks | 2021 - Present
+* Constructed end-to-end features using TypeScript, React frontends, and Node.js backends.

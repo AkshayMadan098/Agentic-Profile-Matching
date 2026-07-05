@@ -1,0 +1,7 @@
+Sherlock Holmes
+Email: sherlock.h@email.com
+Phone: 44-20-555-0277
+Professional Summary: Systems Architect with 10 years of experience. Deep understanding of C++, Go, and Linux systems.
+Technical Skills: C++, Go, Python, Linux, Bash, Git
+Experience: Principal Systems Architect | BakerStreet Tech | 2016 - Present
+* Designed distributed systems and database engines in Go and C++.

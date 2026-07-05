@@ -1,0 +1,7 @@
+Tony Stark
+Email: tony@stark.com
+Phone: 310-555-0288
+Professional Summary: Lead SRE and Infrastructure Architect with 12 years of experience. Expert in AWS, Kubernetes, Docker, Terraform, and Go.
+Technical Skills: AWS, Kubernetes, Docker, Terraform, Go, Python, Git, CI/CD, Bash
+Experience: Chief SRE | Stark Industries | 2014 - Present
+* Orchestrated automated, global container infrastructures hosting microservices.

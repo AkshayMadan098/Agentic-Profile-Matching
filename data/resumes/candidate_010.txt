@@ -1,0 +1,7 @@
+Julia Roberts
+Email: julia.r@email.com
+Phone: 310-555-0177
+Professional Summary: Android Developer with 4 years of experience in Java, Kotlin, and Gradle setups.
+Technical Skills: Java, Kotlin, Android SDK, Git
+Experience: Mobile Engineer | PhoneApps | 2022 - Present
+* Built custom Android apps and published to Google Play Store.

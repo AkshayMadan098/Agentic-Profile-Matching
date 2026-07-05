@@ -1,0 +1,7 @@
+Kevin Malone
+Email: kevin.m@email.com
+Phone: 570-555-0188
+Professional Summary: Junior Backend Developer with 1 year of experience in Python and Flask.
+Technical Skills: Python, Flask, SQL, Git
+Experience: Junior Backend Developer | DunderMifflin | 2025 - Present
+* Created simple backend server configurations and database schemas.

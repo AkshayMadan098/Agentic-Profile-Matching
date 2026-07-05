@@ -1,0 +1,7 @@
+Ian Malcolm
+Email: ian.m@email.com
+Phone: 512-555-0166
+Professional Summary: Data Infrastructure Architect with 9 years of experience. Specializes in SQL, MongoDB, and Python scaling.
+Technical Skills: Python, SQL, PostgreSQL, MongoDB, Redis, Docker
+Experience: Database Architect | DinoData | 2017 - Present
+* Maintained large database clusters and optimized search indexing latency.

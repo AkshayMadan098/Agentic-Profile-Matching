@@ -1,0 +1,7 @@
+Laura Palmer
+Email: laura.p@email.com
+Phone: 206-555-0199
+Professional Summary: Cloud SRE with 5 years of experience. Expert in Kubernetes, AWS, Terraform, and site reliability.
+Technical Skills: AWS, Kubernetes, Docker, Terraform, Bash, Linux, CI/CD
+Experience: Site Reliability Engineer | TwinPeaks Cloud | 2021 - Present
+* Configured automated monitoring alerting and managed multi-tenant EKS clusters.

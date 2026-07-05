@@ -1,0 +1,7 @@
+Nancy Drew
+Email: nancy.d@email.com
+Phone: 845-555-0222
+Professional Summary: Cyber Security Analyst and Scripting expert with 4 years of experience.
+Technical Skills: Python, Bash, Linux, Wireshark, SQL
+Experience: Security Specialist | DetectIT | 2022 - Present
+* Automated system audit checks using Python scripting.

@@ -1,0 +1,7 @@
+Michael Scott
+Email: regionalmanager@email.com
+Phone: 570-555-0211
+Professional Summary: Frontend UI developer with 3 years of experience in Angular and TypeScript.
+Technical Skills: JavaScript, TypeScript, Angular, HTML5, CSS3, Git
+Experience: UI Developer | PaperUI | 2023 - Present
+* Built business dashboards using Angular and custom styles.

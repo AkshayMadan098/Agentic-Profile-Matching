@@ -1,0 +1,7 @@
+Oscar Martinez
+Email: oscar.m@email.com
+Phone: 570-555-0233
+Professional Summary: Database Administrator with 6 years of experience. Master of SQL, PostgreSQL, and data integrity.
+Technical Skills: SQL, PostgreSQL, MongoDB, Linux, Bash
+Experience: Lead DBA | Scranton Accounts | 2020 - Present
+* Designed failover database strategies and optimized transaction processing.

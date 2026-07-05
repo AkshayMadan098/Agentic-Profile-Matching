@@ -1,0 +1,7 @@
+Ryan Howard
+Email: temp@email.com
+Phone: 570-555-0266
+Professional Summary: Junior Full Stack Developer with 2 years of experience in React and Node.js.
+Technical Skills: JavaScript, React, Node.js, Express, MongoDB, Git
+Experience: Full Stack Engineer | WUPHF | 2024 - Present
+* Developed social media prototypes in React and Node.

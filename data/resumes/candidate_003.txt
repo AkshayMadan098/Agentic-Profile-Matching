@@ -1,0 +1,7 @@
+Alex Rivera
+Email: alex.rivera@email.com
+Phone: 415-555-0192
+Professional Summary: Senior Frontend Engineer with 6 years of experience designing, building, and maintaining responsive web applications. Expert in React, TypeScript, and modern state management libraries. Passionate about page optimization, accessibility, and clean CSS interfaces.
+Technical Skills: JavaScript, TypeScript, HTML5, CSS3, React, Redux, Next.js, Express, TailwindCSS, Docker, Git, GraphQL
+Experience: Frontend Tech Lead | WebApps Inc | 2022 - Present
+* Led a team of 4 developers to build a high-performance analytics dashboard using React, TypeScript, and Redux.

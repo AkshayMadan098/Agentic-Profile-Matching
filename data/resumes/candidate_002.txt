@@ -1,0 +1,7 @@
+Bob Chen
+Email: bob.chen@email.com
+Phone: 510-555-0143
+Professional Summary: Backend Software Engineer with 8 years of experience specializing in server-side logic, API design, and database management. Deep expertise in Python, Django, Flask, Node.js, and PostgreSQL. Experienced in scaling microservices and implementing Dockerized containers.
+Technical Skills: Python, Django, Flask, FastAPI, Node.js, PostgreSQL, MongoDB, Redis, Docker, Git, Nginx, CI/CD pipelines, JavaScript
+Experience: Senior Backend Engineer | ServerCraft | 2021 - Present
+* Architected a real-time messaging pipeline using Python, Node.js, Django channels, and Redis.

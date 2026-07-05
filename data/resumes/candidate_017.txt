@@ -1,0 +1,7 @@
+Quinn Fabray
+Email: quinn.f@email.com
+Phone: 419-555-0255
+Professional Summary: Java Enterprise Developer with 5 years of experience. Expert in Spring Boot and PostgreSQL.
+Technical Skills: Java, Spring Boot, SQL, PostgreSQL, Git
+Experience: Software Engineer | EnterpriseJava | 2021 - Present
+* Built enterprise microservices in Spring Boot for financial clients.

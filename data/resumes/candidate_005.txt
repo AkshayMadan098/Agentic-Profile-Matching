@@ -1,0 +1,7 @@
+Evan Wright
+Email: evan.wright@email.com
+Phone: 206-555-0122
+Professional Summary: Senior Python Developer with 7 years of experience. Experienced in microservice architecture, FastAPI, and PostgreSQL.
+Technical Skills: Python, FastAPI, Django, PostgreSQL, Docker, Git, CI/CD
+Experience: Senior Backend Developer | DataFlow | 2020 - Present
+* Designed scalable data pipelines and RESTful APIs using FastAPI and PostgreSQL.

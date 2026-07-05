@@ -1,0 +1,7 @@
+Peter Parker
+Email: peter.p@email.com
+Phone: 718-555-0244
+Professional Summary: Senior Frontend React Developer with 8 years of experience. Expert in JavaScript, Redux, and React.
+Technical Skills: JavaScript, React, Redux, Webpack, Git, HTML5, CSS3
+Experience: Tech Lead | DailyBugle Tech | 2018 - Present
+* Developed state-management modules in Redux supporting large media feeds.

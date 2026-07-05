@@ -1,0 +1,7 @@
+Charlie Miller
+Email: charlie.miller@email.com
+Phone: 650-555-0187
+Professional Summary: Reliable DevOps and Site Reliability Engineer with 4 years of experience orchestrating large-scale cloud infrastructures on AWS and GCP. Specialized in container orchestration via Kubernetes, Infrastructure as Code (Terraform), and automated continuous delivery.
+Technical Skills: AWS, Kubernetes, Terraform, Docker, Python, Bash, Go, CI/CD
+Experience: Cloud Infrastructure Engineer | CloudScale | 2022 - Present
+* Managed production Kubernetes clusters (EKS) hosting 100+ containerized microservices.
